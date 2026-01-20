@@ -1,0 +1,1 @@
+export const WEPAYMENT_OPTIONS = Symbol("WEPAYMENT_OPTIONS");
